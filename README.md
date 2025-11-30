@@ -1,15 +1,17 @@
-# CommonLibSSE-NG Plugin Template
+# Custom Skills Framework NG(VR, SSE, AE)
 
-This is a basic plugin template using CommonLibSSE-NG.
+A port of the Custom Skills Framework built off of the original version at https://github.com/Exit-9B/CustomSkills.
+Original version licensed under MIT; license and attribution included at LICENSE.MIT.
+1.5 offsets sourced from https://github.com/Fuzzlesz/CustomSkills-1.5.
 
-### Requirements
+### Requirements 
 * [XMake](https://xmake.io) [2.8.2+]
 * C++23 Compiler (MSVC, Clang-CL)
 
 ## Getting Started
 ```bat
-git clone --recurse-submodules https://github.com/libxse/commonlibsse-ng-template
-cd commonlibsse-ng-template
+git clone --recurse-submodules https://github.com/Iamgoofball/CustomSkills-NG
+cd CustomSkills-NG
 ```
 
 ### Build
